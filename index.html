@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffdfb2">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>致今天的寿星 · 一月八日</title>
+  <link rel="preload" as="image" href="images/morning.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ambient" aria-hidden="true"></div>
+  <main id="stage" data-scene="morning" aria-label="一月八日的生日礼物">
+    <div id="world">
+      <img id="art" alt="阳光下的元宝趴在一只奶油色的信封上" src="images/morning.jpg">
+      <canvas id="life" aria-hidden="true"></canvas>
+    </div>
+    <div id="tint"></div>
+    <div id="heading">
+      <div id="date">1 月 8 日</div>
+      <h1 id="title">致今天的寿星</h1>
+      <div id="sub"></div>
+    </div>
+    <canvas id="air" aria-hidden="true"></canvas>
+    <button id="touch" aria-label="拆开信封"></button>
+    <div id="stars"></div>
+    <div id="photo" hidden><img alt="藏在云间的爱心"><span>1 月 8 日　♡</span></div>
+    <article id="letter" hidden>
+      <div id="message"></div>
+      <div id="signature"></div>
+    </article>
+    <section id="coupon" aria-labelledby="giftTitle" hidden>
+      <div id="giftPaper">
+        <h2 id="giftTitle"><span class="packet-seal" aria-hidden="true">🧧</span> 滢滢送来的零花钱</h2>
+        <label for="tail" class="gift-label">支付宝红包口令</label>
+        <div class="gift-code">
+          <code id="code"></code><span aria-hidden="true">·</span>
+          <input id="tail" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="✦✦✦✦✦✦"
+            aria-label="口令后六位数字" aria-describedby="tailHint" autocomplete="off" autocapitalize="off"
+            autocorrect="off" spellcheck="false" enterkeyhint="done">
+        </div>
+        <label id="tailHint" for="tail">点星星，填入滢滢告诉你的 6 位数字</label>
+        <div id="catNote">
+          <p>咦？怎么少了一半？<br>我只负责保管前半部分，<br>剩下的请找滢滢本人领取。</p>
+          <div class="signed">—— 元宝 🐾</div>
+        </div>
+        <div id="peek" hidden>
+          <svg viewBox="0 172 651 485" aria-hidden="true">
+            <defs>
+              <clipPath id="petals">
+                <path d="M53 646 Q37 634 41 618 Q18 616 10 592 Q21 567 53 546 Q47 524 72 517 Q18 512 14 464 Q40 400 101 401 Q67 373 72 340 Q91 292 169 300 Q174 236 213 226 Q258 222 286 271 Q303 219 361 206 Q392 214 413 266 Q442 243 479 256 Q538 269 523 347 Q585 342 606 388 Q607 439 566 462 Q613 470 623 525 Q620 556 585 568 L615 650 L615 673 L54 675Z"/>
+              </clipPath>
+            </defs>
+            <image id="peekArt" width="664" height="1173" clip-path="url(#petals)"/>
+            <path d="M67 299l-30 -21m64 -1 -17 -43m457 54 23 -31m-7 64 39 -10" stroke="#c66d28" stroke-width="12" stroke-linecap="round" fill="none"/>
+          </svg>
+          <p>钱是你的，<br>猫条是我的。</p>
+        </div>
+        <div id="manualBox" hidden>
+          <label for="manual">长按下面的完整口令，选择「复制」</label>
+          <input id="manual" type="text" readonly autocomplete="off" spellcheck="false">
+        </div>
+        <div class="gift-actions">
+          <button id="copy" type="button" disabled>复制完整口令</button>
+          <button id="openPay" type="button" disabled>打开支付宝</button>
+        </div>
+        <div id="receipt" role="status" aria-live="polite"></div>
+        <details id="guide">
+          <summary>零花钱领取指南</summary>
+          <ol>
+            <li>复制完整口令</li>
+            <li>打开支付宝</li>
+            <li>在首页搜索<strong>「口令红包」</strong></li>
+            <li>进入后粘贴刚刚复制的口令</li>
+            <li>拆红包！</li>
+          </ol>
+          <p>学会了吗？反正我学会了。</p>
+          <div class="signed">—— 元宝 🐾</div>
+        </details>
+      </div>
+    </section>
+    <div id="packet" hidden><span>福</span></div>
+    <div id="lavender" hidden aria-hidden="true"><i></i><b>♥</b></div>
+    <div id="tools">
+      <button id="back" aria-label="上一幕" hidden><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5L4 12l7 7"/></svg></button>
+      <button id="sound" aria-label="开启声音" title="开启声音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 17V6l11-2v11M9 9l11-2"/><ellipse cx="6" cy="17.5" rx="3" ry="2.4"/><ellipse cx="17" cy="15.5" rx="3" ry="2.4"/></svg></button>
+    </div>
+    <div id="actions">
+      <button id="go">拆开信封</button>
+      <div id="again" hidden>
+        <button id="review">重看礼物</button>
+        <button id="replay">再过一次生日</button>
+      </div>
+    </div>
+    <div id="wipe" hidden></div>
+    <div id="announce" role="status" class="sr"></div>
+    <noscript>请用支持 JavaScript 的浏览器打开生日礼物。</noscript>
+  </main>
+  <div id="dialog" role="dialog" aria-modal="true" aria-label="一月八日" hidden>
+    <section>
+      <button id="close" aria-label="关闭">×</button>
+      <div id="album" hidden><h2>今天收到的礼物</h2><div id="memories"></div></div>
+      <div id="poster" hidden><img id="print" alt="生日快乐，滢滢和元宝"><footer>长按图片保存，或 <a id="download" download="一月八日.jpg">下载海报</a></footer></div>
+      <form id="prepare" hidden>
+        <h2>准备寿星专属链接</h2>
+        <p>只填前半段，格式为 HBD 加六位生日数字。拿到链接的人能看到这部分，请只发给寿星。留给她当面输入的六位数字不用填。</p>
+        <label>口令前半段<input id="token" required placeholder="HBD + 六位生日数字" autocomplete="off" spellcheck="false"></label>
+        <div id="prefixError" role="status"></div>
+        <button type="submit">生成链接和二维码</button>
+        <textarea id="link" readonly hidden aria-label="专属链接"></textarea>
+        <button type="button" id="copylink" hidden>复制链接</button>
+        <div id="invitation" hidden>
+          <img id="inviteQR" alt="寿星专属邀请二维码">
+          <a id="saveQR" download="一月八日-邀请二维码.png">保存二维码</a>
+          <small>也可以长按图片保存。请用手机试扫后再打印。</small>
+        </div>
+      </form>
+    </section>
+  </div>
+  <script src="brush.js"></script>
+  <script src="music.js"></script>
+  <script src="paint.js"></script>
+  <script src="qr.js"></script>
+  <script src="gift.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>
